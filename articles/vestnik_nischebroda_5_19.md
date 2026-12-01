@@ -3,7 +3,7 @@
 *Автор выпуска - Артем Бизяев художник-сценарист, важная фигура в нашей комикс индустрии, ранее живший на Пафосе.*
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_4_19/1.jpg" width="580">
+  <img src="../images/vestnik_nischebroda_5_19/1.jpg" width="580">
 </p>
 
 ## 150 рублей:
@@ -11,8 +11,8 @@
 Вот только что впервые прочитал комикс Вивеса/Санлавиля **«Hollywood Жан»**, который, как оказалось, уже пару лет пылится на полках комиксшопов и очень фигово продается, что меня сильно удивило, ведь этот комикс - лучшее, что я читал за последний месяц, и стоит всего 250 рублей. Так что, смело инвестируй дополнительные 100 рублей и покупать **«Hollywood Жан»**, а я скрещу пальцы на то, чтобы Комфедерация купила лицензию на серию Lastman от этих крутых авторов.
 
 <p align="center">
-  <a href="https://www.28oi.ru/product/hollywood-zhan"><img src="../images/vestnik_nischebroda_4_19/2.jpg" width="260"></a>
-  <img src="../images/vestnik_nischebroda_4_19/3.jpg" width="260">
+  <a href="https://www.28oi.ru/product/hollywood-zhan"><img src="../images/vestnik_nischebroda_5_19/2.jpg" width="260"></a>
+  <img src="../images/vestnik_nischebroda_5_19/3.jpg" width="260">
 </p>
 
 *Итого:* **«Hollywood Жан»** (250 рублей) + **микрозайм до зарплаты** (100 рублей)
@@ -23,9 +23,9 @@
 Осталось только раздобыть еще полтора кеса на билет на питерский Комиккон.
 
 <p align="center">
-  <a href="https://www.28oi.ru/product/torchki-iz-aziatskogo-supermarketa"><img src="../images/vestnik_nischebroda_4_19/4.jpg" width="182"></a>
-  <a href="https://www.28oi.ru/product/sedboy"><img src="../images/vestnik_nischebroda_4_19/5.jpg" width="182"></a>
-  <img src="../images/vestnik_nischebroda_4_19/6.jpg" width="182">
+  <img src="../images/vestnik_nischebroda_5_19/4.jpg" width="182"></a>
+  <img src="../images/vestnik_nischebroda_5_19/5.jpg" width="182"></a>
+  <img src="../images/vestnik_nischebroda_5_19/6.jpg" width="182">
 </p>
 
 *Итого:* **«Торчки из азиатского супермаркета»** (250 рублей) + **«Сэдбой»** (400 рублей) + **«Vegeta»** (50 рублей)
@@ -35,14 +35,14 @@
 Если в твоей квартире кроме пакета с пакетами из пятерочки, есть еще пакет для пакетов из 28-ого, значит пришла пора купить тряпичную сумку и не засирать полиэтиленом Россию.
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_4_19/7.jpg" width="580">
+  <img src="../images/**vestnik_nischebroda_4_19**/7.jpg" width="580">
 </p>
 
 Иди в паблик к North x Carolina и купи там супер-красивый шоппер **«Freak Friends»** за 1500 рублей.
 Кстати, на CCSPb North Carolina презентует свой комикс про пса Блэк Майка - не забудь подкопить деньжат и на него.
 
 <p align="center">
-  <a href="https://vk.com/nxcarolina?w=wall-57070766_4323"><img src="../images/vestnik_nischebroda_4_19/8.jpg" width="260"></a>
+  <img src="../images/vestnik_nischebroda_5_19/8.jpg" width="260"></a>
 </p>
 
 *Итого:* шоппер **«Freak Friends»** (1500 рублей)
@@ -54,9 +54,9 @@
 Сингл **«Вор теней»** в печатной версии будет продаваться на ККСПб, а электронку можно прочитать уже сегодня легально и бесплатно. Но я таки настаиваю на покупке сингла, ведь иначе не видать нам продолжения. Черт знает какой будет ценник - рублей 150, наверное.
 
 <p align="center">
-  <a href="https://vk.com/terletsky_comics?w=wall-101952234_6607"><img src="../images/vestnik_nischebroda_4_19/9.jpg" width="182"></a>
-  <a href="https://www.28oi.ru/product/russkie-obedinyayutsya-s-krokodilami-i-napadayut-na-"><img src="../images/vestnik_nischebroda_4_19/10.jpg" width="182"></a>
-  <a href="https://vk.com/@comicsboom-vor-tenei-jj-comicsboom"><img src="../images/vestnik_nischebroda_4_19/11.jpg" width="182"></a>
+  <img src="../images/vestnik_nischebroda_5_19/9.jpg" width="182"></a>
+  <img src="../images/**vestnik_nischebroda_4_19**/10.jpg" width="182"></a>
+  <img src="../images/**vestnik_nischebroda_4_19**/11.jpg" width="182"></a>
 </p>
 
 Так же из несвежих новинок питерского КомикКона:
@@ -66,10 +66,10 @@
 Оставшиеся деньги спусти на аллее авторов на ККСПб. Только у наклеечниц ничего не покупай - пошли они к черту! Пусть комиксы рисуют, лентяйки.
 
 <p align="center">
-  <a href="https://vk.com/comfed?w=wall-123020462_3580"><img src="../images/vestnik_nischebroda_4_19/12.jpg" width="143"></a>
-  <a href="https://vk.com/comfed?w=wall-123020462_3588"><img src="../images/vestnik_nischebroda_4_19/13.jpg" width="143"></a>
-  <a href="https://vk.com/wall-149958968_314"><img src="../images/vestnik_nischebroda_4_19/14.jpg" width="143"></a>
-  <a href="https://www.28oi.ru/product/pervyy-chelovek-na-zemle"><img src="../images/vestnik_nischebroda_4_19/15.jpg" width="143"></a>
+  <a href="https://vk.com/comfed?w=wall-123020462_3580"><img src="../images/vestnik_nischebroda_5_19/12.jpg" width="143"></a>
+  <a href="https://vk.com/comfed?w=wall-123020462_3588"><img src="../images/vestnik_nischebroda_5_19/13.jpg" width="143"></a>
+  <a href="https://vk.com/wall-149958968_314"><img src="../images/vestnik_nischebroda_5_19/14.jpg" width="143"></a>
+  <a href="https://www.28oi.ru/product/pervyy-chelovek-na-zemle"><img src="../images/vestnik_nischebroda_5_19/15.jpg" width="143"></a>
 </p>
 
 *Итого:* шоппер **«Черепашки-ниндзя против Фантастических тварей»** (550 рублей) + **«Русские объединяются с крокодилами и нападают на Европу»** (350 рублей) + **«Вор теней»** (150 рублей) + **«Псы. Galaxy Gang. Добро пожаловать на Хунд»** (350 рублей) + **«This is Комикс»** (350 рублей) + **«Мутаген»** (300 рублей) + **«Первый человек на Земле»** (300 рублей)
