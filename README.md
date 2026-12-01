@@ -34,7 +34,7 @@
 - [Вестник нищеброда: сентябрь 2018](articles/vestnik_nischebroda_9_18.md) — В гостях Роман Дмитровский.
 - [Вестник нищеброда: февраль 2019](articles/vestnik_nischebroda_2_19.md) — В гостях Тамри.
 - [Вестник нищеброда: февраль 2019 (выпуск 2)](articles/vestnik_nischebroda_2_19.md) — В гостях Вячеслав Бедеров.
-- - [Вестник нищеброда: февраль 2019](articles/vestnik_nischebroda_3_19.md) — В гостях Тамри.
+- [Вестник нищеброда: февраль 2019](articles/vestnik_nischebroda_3_19.md) — В гостях Тамри.
 - [Вестник нищеброда: март 2019](articles/vestnik_nischebroda_4_19.md) — В гостях Алексей Шпаковский.
 - [Вестник нищеброда: апрель 2019](articles/vestnik_nischebroda_5_19.md) — В гостях Артём Бизяев.
 
