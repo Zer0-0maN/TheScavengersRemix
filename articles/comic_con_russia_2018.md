@@ -19,7 +19,3 @@
 ![Графики & Волшебство — 5](../images/grafiki_i_volshebstvo_10_18/5.jpg)
 
 ![Графики & Волшебство — 6](../images/grafiki_i_volshebstvo_10_18/6.jpg)
-
-![Графики & Волшебство — 7](../images/grafiki_i_volshebstvo_10_18/7.jpg)
-
-![Графики & Волшебство — 8](../images/grafiki_i_volshebstvo_10_18/8.jpg)
