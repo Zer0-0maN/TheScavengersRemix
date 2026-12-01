@@ -1,7 +1,7 @@
 # Вестник нищеброда
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda/1.jpg" width="600">
+  <img src="../images/vestnik_nischebroda_11_16/1.jpg" width="600">
 </p>
 
 Сейчас выходит такое количество комиксов, что покупать всё становится почти невозможно. Поэтому мы запускаем новую рубрику “Вестник нищеброда”, в которой будем отбирать самые важные, интересные и необычные комиксы за прошедший месяц, оставаясь в жестких финансовых рамках: 150, 700, 1400 - и ни рублём больше. И бонусом, ежемесячно мы будем звать гостей и узнавать, на что потратили бы они 3000 рублей. Ну что, поехали!
@@ -14,7 +14,7 @@
 **Итого: “Зигги: космический хомяк” (130 рублей).**
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda/2.jpg" width="268">
+  <img src="../images/vestnik_nischebroda_11_16/2.jpg" width="268">
 </p>
 
 ### Вариант 2:
@@ -23,7 +23,7 @@
 **Итого: “ПМЧН Что если..” (150 рублей).**
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda/3.jpg" width="256">
+  <img src="../images/vestnik_nischebroda_11_16/3.jpg" width="256">
 </p>
 
 ## 700 Рублей. “Стипендия в ПТУ”.
@@ -35,8 +35,8 @@
 **Итого: “Понимания комикса” (550 рублей), “Зигги: космический хомяк” (130 рублей) = 680 рублей.**
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda/4.jpg" width="262">
-  <img src="../images/vestnik_nischebroda/2.jpg" width="268">
+  <img src="../images/vestnik_nischebroda_11_16/4.jpg" width="262">
+  <img src="../images/vestnik_nischebroda_11_16/5.jpg" width="268">
 </p>
 
 ### Вариант 2:
@@ -46,8 +46,8 @@
 **Итого: “Новая Волна” (600 рублей) + “Би и Паппикэт” (100 рублей) = 700 рублей.**
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda/5.jpg" width="274">
-  <img src="../images/vestnik_nischebroda/6.jpg" width="260">
+  <img src="../images/vestnik_nischebroda_11_16/6.jpg" width="274">
+  <img src="../images/vestnik_nischebroda_11_16/7.jpg" width="260">
 </p>
 
 ## 1400 Рублей. “ВУЗовская стипендия”.
@@ -59,10 +59,10 @@
 **Итого: “Лига Выдающихся Джентльменов” (600 рублей) + “Понимание комикса” (550 рублей) + “Зигги: космический хомяк” (120 рублей) + “Би и Паппикэт” (100 рублей) = 1370 рублей.**
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda/7.jpg" width="145">
-  <img src="../images/vestnik_nischebroda/4.jpg" width="145">
-  <img src="../images/vestnik_nischebroda/2.jpg" width="145">
-  <img src="../images/vestnik_nischebroda/6.jpg" width="145">
+  <img src="../images/vestnik_nischebroda_11_16/8.jpg" width="145">
+  <img src="../images/vestnik_nischebroda_11_16/9.jpg" width="145">
+  <img src="../images/vestnik_nischebroda_11_16/10.jpg" width="145">
+  <img src="../images/vestnik_nischebroda_11_16/11.jpg" width="145">
 </p>
 
 ### Вариант 2:
@@ -71,9 +71,9 @@
 **Итого: “Герметический гараж” (1200 рублей) + “Дон Кихот” (290 рублей) + десять жвачек по рублю (10 рублей) = 1500 рублей. \***
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda/8.jpg" width="205">
-  <img src="../images/vestnik_nischebroda/9.jpg" width="205">
-  <img src="../images/vestnik_nischebroda/10.jpg" width="145">
+  <img src="../images/vestnik_nischebroda_11_16/12.jpg" width="205">
+  <img src="../images/vestnik_nischebroda_11_16/13.jpg" width="205">
+  <img src="../images/vestnik_nischebroda_11_16/14.jpg" width="145">
 </p>
 
 ## 3000 Рублей. Закуп от special-luxury-guest
@@ -87,10 +87,10 @@
 **Итого: "Zombie MAX" и "Zombie Simon Garth MAX" (1650 рублей) + “Марвел зомби” и “Ходячих мертвецов” (1150 рублей) = 2800 рублей.**
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda/11.jpg" width="145">
-  <img src="../images/vestnik_nischebroda/12.jpg" width="145">
-  <img src="../images/vestnik_nischebroda/13.jpg" width="145">
-  <img src="../images/vestnik_nischebroda/14.jpg" width="145">
+  <img src="../images/vestnik_nischebroda_11_16/15.jpg" width="145">
+  <img src="../images/vestnik_nischebroda_11_16/16.jpg" width="145">
+  <img src="../images/vestnik_nischebroda_11_16/17.jpg" width="145">
+  <img src="../images/vestnik_nischebroda_11_16/18.jpg" width="145">
 </p>
 
 ---
