@@ -14,7 +14,7 @@
 Вы также можете стрельнуть 30 рублей сверху и купить **«Круты Пацан»** от Жени Киямова, выпущенного издательством «Комфедерация». Беларуска мова, **180 рублей.** Смешной. Есть шаверма.
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_3/1.jpg" width="288">
+  <img src="../images/vestnik_nischebroda_3_17/1.jpg" width="288">
 </p>
 
 ## 700-750 рублей. «Нет, я не пойду в кино на «Логана», «Патерсона» и «На игле 2».
@@ -23,33 +23,33 @@
 А раз это школьник, то нужно взять, непременно, комиксы про Дэдпула. И тут беспроигрышный вариант на случай, если вы даже не читаете его регулярные серии. **«Хоукай против Дэдпула» —** это больше Дэдпул, чем Хоукай, конечно, но зато **«Дэдпул. Бульварное чтиво»** — это чистая правда про этот комикс. Итого 350+280 = **630 рублей,** и у вас ещё остаются деньги на обратную дорогу.
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_3/2.jpg" width="264">
-  <img src="../images/vestnik_nischebroda_3/3.jpg" width="266">
+  <img src="../images/vestnik_nischebroda_3_17/2.jpg" width="264">
+  <img src="../images/vestnik_nischebroda_3_17/3.jpg" width="266">
 </p>
 
 ### Вариант 2 «Альтернативный супергеройский»
 Не любите «Дэдпула», но любите смешную и классную новую супергероику от MARVEL? Понравились «Совершенные Враги Человека-Паука» и «Силач и Железный Кулак»? Прекрасно, ведь вышел лучший в мире **«Серебряный Сёрфер. Том 1. Новый рассвет»,** это хороший Дэн Слотт и вечно прекрасный Майк Оллред. **«Лунная Девочка и ДиноДьявол. Том 1. Лучшие друзья навсегда» —** это та история про нелюдей, которую мы заслужили. А ещё там есть огромный красный динозавр. Что вам ещё надо? **350+350 = 700 рублей.** Ещё вышел заключительный седьмой том **«Сорвиголовы»,** и если вы собирали серию, то просто замените его на «Лунную девочку». Сёрфера заменять не надо.
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_3/4.jpg" width="263">
-  <img src="../images/vestnik_nischebroda_3/5.jpg" width="258">
+  <img src="../images/vestnik_nischebroda_3_17/4.jpg" width="263">
+  <img src="../images/vestnik_nischebroda_3_17/5.jpg" width="258">
 </p>
 
 ### Вариант 3 «Альтернативный»
 Тут вы виртуозно выстраиваете комбинацию из трёх комиксов **«Хрононавты»** от Марка Миллара – это будто бы «Придурки и машина времени» из «Робоцыпа», в **«Я ненавижу страну чудес»** девочка Гертруда крошит волшебный мир в мелкую щепу с божественной графикой Скотти Янга, а **«Время приключений. Академия Банановой Стражи» -** это, возможно, один из самых смешных комиксов по вселенной «Времени приключений». Выбирайте два из трёх, это будет достаточно равноценно, и вы получите заветные 350+350 = **700 рублей.** Ах да, ещё же вышел восьмой том **«Ходячих Мертвецов».** Надо брать. Он тоже **350 рублей.** Замените по своему вкусу.
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_3/6.jpg" width="192">
-  <img src="../images/vestnik_nischebroda_3/7.jpg" width="197">
-  <img src="../images/vestnik_nischebroda_3/8.jpg" width="191">
+  <img src="../images/vestnik_nischebroda_3_17/6.jpg" width="192">
+  <img src="../images/vestnik_nischebroda_3_17/7.jpg" width="197">
+  <img src="../images/vestnik_nischebroda_3_17/8.jpg" width="191">
 </p>
 
 ### Вариант 4 «Нет, я хочу большую книгу в твёрдом переплёте»
 Ради этих ребят я расширил планку до 750 рублей. **«Воскресение Рэйчел»** я сам ещё не купил, но хотел бы, а стоит оно **720 рублей,** и, кажется, достаточно интересно и заслуживает внимание. И, конечно же, не стоит думать, а надо просто брать и БРАТЬ **«Дядюшка Скрудж и Дональд Дак. Сын Солнца» - 750 рублей,** море эмоций и классные комиксы, ностальгия и не только. Ещё есть **«Зелёная стрела. Год первый»,** который стоит **630 рублей,** и на сдачу вы возьмете ещё выпуск **«Бесобоя» и «Экслибриума» (60+60+630 = 750 рублей)**, но лично я бы на такой скучный вариант никогда не согласился.
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_3/9.jpg" width="277">
-  <img src="../images/vestnik_nischebroda_3/10.jpg" width="312">
+  <img src="../images/vestnik_nischebroda_3_17/9.jpg" width="277">
+  <img src="../images/vestnik_nischebroda_3_17/10.jpg" width="312">
 </p>
 
 ## 1400 рублей. «У меня есть работа и для меня это не деньги»
@@ -60,29 +60,29 @@
 «Классические черепашки-ниндзя. Том 4» (860 р.) + «Человек-Паук. Рыцари Marvel. Ночь Битв» (350 руб) + «Круты Пацан» (180 руб) = 1390 рублей
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_3/11.jpg" width="188">
-  <img src="../images/vestnik_nischebroda_3/1.jpg" width="205">
-  <img src="../images/vestnik_nischebroda_3/12.jpg" width="187">
+  <img src="../images/vestnik_nischebroda_3_17/11.jpg" width="188">
+  <img src="../images/vestnik_nischebroda_3_17/12.jpg" width="205">
+  <img src="../images/vestnik_nischebroda_3_17/13.jpg" width="187">
 </p>
 
 ### Вариант 2. «Я собираю все серии, мне нужны продолжения»
 «Сорвиголова. Том 7» (350 р.) + «Стражи Галактики. Том 2» (350 р.) + «Дэдпул. Том 5. Что происходит в Вегасе» (350 р.) + «Ходячие Мертвецы. Том 8» (350 р.) = 1400 рублей
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_3/13.jpg" width="146">
-  <img src="../images/vestnik_nischebroda_3/14.jpg" width="138">
-  <img src="../images/vestnik_nischebroda_3/15.jpg" width="143">
-  <img src="../images/vestnik_nischebroda_3/16.jpg" width="138">
+  <img src="../images/vestnik_nischebroda_3_17/14.jpg" width="146">
+  <img src="../images/vestnik_nischebroda_3_17/15.jpg" width="138">
+  <img src="../images/vestnik_nischebroda_3_17/16.jpg" width="143">
+  <img src="../images/vestnik_nischebroda_3_17/17.jpg" width="138">
 </p>
 
 ### Вариант 3. «Я еб***тый и читаю всё подряд»
 «Боровицкий №8» (200) + «Серебряный Сёрфер. Том 1» (350) + «Бэтмен. Человек из ниоткуда» (120) + «Железный Кулак. Ашет» (750) = 1420 рублей (идите в магазин с другом, стрельнёте у него 20, или попросите скидку)
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_3/17.jpg" width="152">
-  <img src="../images/vestnik_nischebroda_3/4.jpg" width="142">
-  <img src="../images/vestnik_nischebroda_3/18.jpg" width="136">
-  <img src="../images/vestnik_nischebroda_3/19.jpg" width="134">
+  <img src="../images/vestnik_nischebroda_3_17/18.jpg" width="152">
+  <img src="../images/vestnik_nischebroda_3_17/19.jpg" width="142">
+  <img src="../images/vestnik_nischebroda_3_17/20.jpg" width="136">
+  <img src="../images/vestnik_nischebroda_3_17/21.jpg" width="134">
 </p>
 
 ## 3000 рублей. «Соврал деду, что у тебя день рождения, дед старый и поверил».
@@ -101,10 +101,10 @@
 «Темная победа» (1010) + «Воскресение Рэйчел» (720) + «Классические черепашки-ниндзя. Том 1» (960) + «Роман, победитель ласточек» (300) = **2990 рублей**
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_3/20.jpg" width="141">
-  <img src="../images/vestnik_nischebroda_3/9.jpg" width="149">
-  <img src="../images/vestnik_nischebroda_3/21.jpg" width="142">
-  <img src="../images/vestnik_nischebroda_3/22.jpg" width="150">
+  <img src="../images/vestnik_nischebroda_3_17/22.jpg" width="141">
+  <img src="../images/vestnik_nischebroda_3_17/23.jpg" width="149">
+  <img src="../images/vestnik_nischebroda_3_17/24.jpg" width="142">
+  <img src="../images/vestnik_nischebroda_3_17/25.jpg" width="150">
 </p>
 
 ### Вариант 2 «Я Виталий»
