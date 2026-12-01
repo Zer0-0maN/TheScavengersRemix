@@ -10,8 +10,8 @@
 **Итого: “Метеора #35” (60) + “Инок #49” (60) = 120**
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_2/1.jpg" width="260">
-  <img src="../images/vestnik_nischebroda_2/2.jpg" width="261">
+  <img src="../images/vestnik_nischebroda_12_16/1.jpg" width="260">
+  <img src="../images/vestnik_nischebroda_12_16/2.jpg" width="261">
 </p>
 
 ### Вариант 2:
@@ -20,7 +20,7 @@
 **Итого: “Медведи Гномы” / “Прибой” (100) + Сингл/календарь по “Черепашкам ниндзя” (50) = 150.**
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_2/3.jpg" width="600">
+  <img src="../images/vestnik_nischebroda_12_16/3.jpg" width="600">
 </p>
 
 ## 700 рублей. “С 1го января я каждый день откладывал по 2 рубля”
@@ -32,8 +32,8 @@
 **Итого: “Боевой парень” (400) + “Сорвиголова: нуар” (280) = 680**
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_2/4.jpg" width="265">
-  <img src="../images/vestnik_nischebroda_2/5.jpg" width="282">
+  <img src="../images/vestnik_nischebroda_12_16/4.jpg" width="265">
+  <img src="../images/vestnik_nischebroda_12_16/5.jpg" width="282">
 </p>
 
 ### Вариант 2:
@@ -43,8 +43,8 @@
 **Итого: “Вижн.” 1 том (350) + “Молодые мстители.” 3 том (350) = 700 рублей.**
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_2/6.jpg" width="258">
-  <img src="../images/vestnik_nischebroda_2/7.jpg" width="268">
+  <img src="../images/vestnik_nischebroda_12_16/6.jpg" width="258">
+  <img src="../images/vestnik_nischebroda_12_16/7.jpg" width="268">
 </p>
 
 ## 1400 рублей. “Наконец-то перевели остаток зарплаты”
@@ -56,9 +56,9 @@
 **Итого: “Нас3” (750) + “Молодые мстители” том 3 (350) + “Сорвиголова: нуар” (280) = 1380**
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_2/8.jpg" width="185">
-  <img src="../images/vestnik_nischebroda_2/7.jpg" width="192">
-  <img src="../images/vestnik_nischebroda_2/5.jpg" width="201">
+  <img src="../images/vestnik_nischebroda_12_16/8.jpg" width="185">
+  <img src="../images/vestnik_nischebroda_12_16/9.jpg" width="192">
+  <img src="../images/vestnik_nischebroda_12_16/10.jpg" width="201">
 </p>
 
 ### Вариант 2:
@@ -70,9 +70,9 @@
 **Итого: “Хильда и полуночный великан” (570) + “Вы просто завидуете моему реактивному ранцу” (430) + “Боевой парень” (400) = 1400 рублей. Надеюсь, в этот раз я не обсчитался.**
 
 <p align="center">
-  <img src="../images/vestnik_nischebroda_2/9.jpg" width="206">
-  <img src="../images/vestnik_nischebroda_2/10.jpg" width="191">
-  <img src="../images/vestnik_nischebroda_2/11.jpg" width="190">
+  <img src="../images/vestnik_nischebroda_12_16/11.jpg" width="206">
+  <img src="../images/vestnik_nischebroda_12_16/12.jpg" width="191">
+  <img src="../images/vestnik_nischebroda_12_16/13.jpg" width="190">
 </p>
 
 ## 3000 рублей. Закуп от Special-Luxury-Guest
