@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="images/cover.jpg" width="600">
+  <img src="images/cover.jpg" width="800">
 </p>
 
 # Архив статей о комиксах
