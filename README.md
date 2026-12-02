@@ -47,7 +47,7 @@
 - [Вестник нищеброда: август 2017](articles/vestnik_nischebroda_8_17.md) — В гостях Максим Трудов.
 - [Вестник нищеброда: сентябрь 2017](articles/vestnik_nischebroda_9_17.md) — В гостях Руслан Хубиев.
 - [Вестник нищеброда: октябрь 2017](articles/vestnik_nischebroda_10_17.md) — В гостях Вова Апенов.
-- [Вестник нищеброда: ноябрь 2017](articles/vestnik_nischebroda_11_17.md) — В гостях мы сами.
+- [Вестник нищеброда: ноябрь 2017](articles/vestnik_nischebroda_11_17.md) — В гостях Игорь Кислицын.
 - [Вестник нищеброда: сентябрь 2018](articles/vestnik_nischebroda_9_18.md) — В гостях Роман Дмитровский.
 - [Вестник нищеброда: февраль 2019](articles/vestnik_nischebroda_2_19.md) — В гостях Вячеслав Бедеров.
 - [Вестник нищеброда: февраль 2019](articles/vestnik_nischebroda_3_19.md) — В гостях Тамри.
