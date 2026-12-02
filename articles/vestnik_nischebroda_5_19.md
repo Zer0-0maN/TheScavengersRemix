@@ -80,9 +80,8 @@
 У моей подруги была смешная история, когда ее ограбили во дворе и украли пакет двадцать-восьмого. Ток в этом пакете она кошачье говно выносила»
 
 Эта же история, но в картинках:
-<p align="center">
-  <a href="https://vk.com/wall-44374533_2360"><img src="../images/vestnik_nischebroda_5_19/16.jpg" width="143"></a>
-  <a href="https://vk.com/wall-44374533_2360"><img src="../images/vestnik_nischebroda_5_19/17.jpg" width="143"></a>
-  <a href="https://vk.com/wall-44374533_2360"><img src="../images/vestnik_nischebroda_5_19/18.jpg" width="143"></a>
-  <a href="https://vk.com/wall-44374533_2360"><img src="../images/vestnik_nischebroda_5_19/19.jpg" width="143"></a>
-</p>
+<a href="https://vk.com/wall-44374533_2360"><img src="../images/vestnik_nischebroda_5_19/16.jpg" width="800"></a>
+<a href="https://vk.com/wall-44374533_2360"><img src="../images/vestnik_nischebroda_5_19/17.jpg" width="800"></a>
+<a href="https://vk.com/wall-44374533_2360"><img src="../images/vestnik_nischebroda_5_19/18.jpg" width="800"></a>
+<a href="https://vk.com/wall-44374533_2360"><img src="../images/vestnik_nischebroda_5_19/19.jpg" width="800"></a>
+
