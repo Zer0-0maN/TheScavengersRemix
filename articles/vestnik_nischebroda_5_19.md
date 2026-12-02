@@ -55,8 +55,8 @@
 
 <p align="center">
   <img src="../images/vestnik_nischebroda_5_19/9.jpg" width="182"></a>
-  <img src="../images/**vestnik_nischebroda_4_19**/10.jpg" width="182"></a>
-  <img src="../images/**vestnik_nischebroda_4_19**/11.jpg" width="182"></a>
+  <img src="../images/vestnik_nischebroda_5_19/10.jpg" width="182"></a>
+  <img src="../images/vestnik_nischebroda_5_19/11.jpg" width="182"></a>
 </p>
 
 Так же из несвежих новинок питерского КомикКона:
@@ -66,10 +66,23 @@
 Оставшиеся деньги спусти на аллее авторов на ККСПб. Только у наклеечниц ничего не покупай - пошли они к черту! Пусть комиксы рисуют, лентяйки.
 
 <p align="center">
-  <a href="https://vk.com/comfed?w=wall-123020462_3580"><img src="../images/vestnik_nischebroda_5_19/12.jpg" width="143"></a>
-  <a href="https://vk.com/comfed?w=wall-123020462_3588"><img src="../images/vestnik_nischebroda_5_19/13.jpg" width="143"></a>
-  <a href="https://vk.com/wall-149958968_314"><img src="../images/vestnik_nischebroda_5_19/14.jpg" width="143"></a>
-  <a href="https://www.28oi.ru/product/pervyy-chelovek-na-zemle"><img src="../images/vestnik_nischebroda_5_19/15.jpg" width="143"></a>
+  <img src="../images/vestnik_nischebroda_5_19/12.jpg" width="143"></a>
+  <img src="../images/vestnik_nischebroda_5_19/13.jpg" width="143"></a>
+  <img src="../images/vestnik_nischebroda_5_19/14.jpg" width="143"></a>
+ <img src="../images/vestnik_nischebroda_5_19/15.jpg" width="143"></a>
 </p>
 
 *Итого:* шоппер **«Черепашки-ниндзя против Фантастических тварей»** (550 рублей) + **«Русские объединяются с крокодилами и нападают на Европу»** (350 рублей) + **«Вор теней»** (150 рублей) + **«Псы. Galaxy Gang. Добро пожаловать на Хунд»** (350 рублей) + **«This is Комикс»** (350 рублей) + **«Мутаген»** (300 рублей) + **«Первый человек на Земле»** (300 рублей)
+
+**А теперь дополнительные материалы: комментарии автора!!!**
+
+С пакетом отличное фото👌🏻
+У моей подруги была смешная история, когда ее ограбили во дворе и украли пакет двадцать-восьмого. Ток в этом пакете она кошачье говно выносила»
+
+Эта же история, но в картинках:
+<p align="center">
+  <a href="https://vk.com/wall-44374533_2360"><img src="../images/vestnik_nischebroda_5_19/16.jpg" width="143"></a>
+  <a href="https://vk.com/wall-44374533_2360"><img src="../images/vestnik_nischebroda_5_19/17.jpg" width="143"></a>
+  <a href="https://vk.com/wall-44374533_2360"><img src="../images/vestnik_nischebroda_5_19/18.jpg" width="143"></a>
+  <a href="https://vk.com/wall-44374533_2360"><img src="../images/vestnik_nischebroda_5_19/19.jpg" width="143"></a>
+</p>
